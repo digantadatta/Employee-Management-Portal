@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Build output / misc ###
+bin/
+*.class
+*.log
+out/
+.DS_Store
+Thumbs.db
