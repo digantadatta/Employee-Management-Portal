@@ -97,8 +97,13 @@ Note: the test suite contains a Spring Boot context test (`EmpServApplicationTes
 ├── src/main/resources/
 │   ├── application.properties
 │   └── templates/                 # index, new_employee, update_employee (Thymeleaf)
-└── src/test/java/...              # context load test
+├── src/test/java/...              # context load test
+└── .github/workflows/ci.yml       # build and test on every push and pull request
 ```
+
+## Continuous integration
+
+`.github/workflows/ci.yml` builds the project with `mvn -B verify` on Temurin JDK 16 against a throwaway MySQL 8 service container.
 
 ## License
 
